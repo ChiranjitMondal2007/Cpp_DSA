@@ -5,19 +5,22 @@ int power(int a, int b){
     int ans = 1;
 
     for(int i = 1; i<=b; i++){
-        ans = ans * a;
+        ans = ans*a;
     }
+
     return ans;
 }
 
-
 int main(){
+    //* Power of a number
+
     int a,b;
 
-    cin >> a >> b;
+    cin >> a >>b;
 
     int answer = power(a,b);
 
     cout << "Answer is : " << answer << endl;
+
     return 0;
 }
